@@ -7,6 +7,7 @@ import { SocialProofSection } from "./SocialProofSection";
 import MagicRings from "./MagicRings";
 import BentoFeatures from "./BentoFeatures";
 import GetAccess from "./GetAccess";
+import Footer from "./Footer";
 
 const Home = () => {
   const [loading, setLoading] = useState(true);
@@ -63,6 +64,7 @@ const Home = () => {
             <SocialProofSection />
             <BentoFeatures />
             <GetAccess />
+            <Footer />
 
             {/* <div className="w-full flex justify-center py-20 bg-background overflow-hidden relative h-screen">
               <MagicRings color="#E8E8E9" colorTwo="#3A7BBF" />

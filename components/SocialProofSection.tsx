@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef } from "react";
+import { motion } from "framer-motion";
 
 const BRANDS = [
   { name: "Vortex", letter: "V" },
@@ -91,7 +92,13 @@ export function SocialProofSection() {
       <div className="relative z-10 flex flex-col items-center pt-16 pb-24 px-4 gap-20 w-full">
         <div className="h-40 w-full" />
 
-        <div className="w-full max-w-5xl flex flex-col md:flex-row items-center gap-8 md:gap-16 overflow-hidden">
+        <motion.div 
+          initial={{ opacity: 0, y: 40 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, margin: "-100px" }}
+          transition={{ duration: 0.8, ease: "easeOut" }}
+          className="w-full max-w-5xl flex flex-col md:flex-row items-center gap-8 md:gap-16 overflow-hidden"
+        >
           <div className="text-foreground/50 text-sm whitespace-nowrap shrink-0 text-center md:text-left">
             Relied on by brands <br className="hidden md:block" />
             across the globe
@@ -113,7 +120,7 @@ export function SocialProofSection() {
               ))}
             </div>
           </div>
-        </div>
+        </motion.div>
       </div>
     </section>
   );
